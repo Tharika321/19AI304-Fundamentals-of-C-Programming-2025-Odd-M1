@@ -26,7 +26,28 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int num = 100;
+    float decimal = 10.5;
+    char ch = 'A';
+    char str[] = "Welcome";
+
+   printf("Integer literal: %d\n", num);
+   printf("Float literal: %f\n", decimal);
+   printf("Character literal: %c\n", ch);
+   printf("String literal: %s\n", str);
+
+  return 0;
+}
+
 # Output:
+Integer literal: 100
+Float literal: 10.500000
+Character literal: A
+String literal: Welcome
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +78,23 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+#include <stdio.h>
+
+#define PI 3.14
+
+int main()
+{
+    const int num = 100;
+
+   printf("Macro constant: %.2f\n", PI);
+   printf("Constant variable: %d\n", num);
+
+   return 0;
+}
+
 # Output:
+Macro constant: 3.14
+Constant variable: 100
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,8 +118,31 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int a = 10;
+    float b = 20.5;
+    double c = 35.6789;
+    char d = 'A';
+
+   printf("Integer value: %d\n", a);
+   printf("Float value: %f\n", b);
+   printf("Double value: %lf\n", c);
+   printf("Character value: %c\n", d);
+
+   return 0;
+}
+
 # Output:
-# Result: 
+Integer value: 10
+Float value: 20.500000
+Double value: 35.678900
+Character value: A
+# Result:
+Thus, the program was implemented and executed successfully, and the required output was obtained.
+
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
 # IAPR-1- Module 1 - FoC
@@ -120,7 +180,58 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int a, b;
+
+   printf("Enter two integers: ");
+   scanf("%d %d", &a, &b);
+
+   printf("\nArithmetic Operations:\n");
+   printf("Addition = %d\n", a + b);
+   printf("Subtraction = %d\n", a - b);
+   printf("Multiplication = %d\n", a * b);
+
+   if (b != 0)
+    {
+        printf("Division = %d\n", a / b);
+        printf("Remainder = %d\n", a % b);
+    }
+    else
+    {
+        printf("Division and Remainder not possible\n");
+    }
+
+   printf("\nBitwise Operations:\n");
+   printf("AND = %d\n", a & b);
+   printf("OR = %d\n", a | b);
+   printf("XOR = %d\n", a ^ b);
+   printf("Left Shift = %d\n", a << 1);
+   printf("Right Shift = %d\n", a >> 1);
+   printf("NOT of first number = %d\n", ~a);
+   printf("NOT of second number = %d\n", ~b);
+
+  return 0;
+}
+
 # Output:
+Arithmetic Operations:
+Addition = 15
+Subtraction = 5
+Multiplication = 50
+Division = 2
+Remainder = 0
+
+Bitwise Operations:
+AND = 0
+OR = 15
+XOR = 15
+Left Shift = 20
+Right Shift = 5
+NOT of first number = -11
+NOT of second number = -6
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -164,8 +275,30 @@ Thus, the program was implemented and executed successfully, and the required ou
    Print "Special Symbol".
 ### Step 8:   
   Stop
-# Program:
+# Program: 
+#include <stdio.h>
+
+int main()
+{
+    int a = 10;
+    float b = 20.5;
+    double c = 35.6789;
+    char d = 'A';
+
+   printf("Integer value: %d\n", a);
+   printf("Float value: %f\n", b);
+   printf("Double value: %lf\n", c);
+   printf("Character value: %c\n", d);
+
+   return 0;
+}
+
+
 # Output:
+Integer value: 10
+Float value: 20.500000
+Double value: 35.678900
+Character value: A
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
