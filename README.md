@@ -26,28 +26,25 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+```
 #include <stdio.h>
 
-int main()
-{
-    int num = 100;
-    float decimal = 10.5;
-    char ch = 'A';
-    char str[] = "Welcome";
+int main() {
+    int number = 10;
+    float price = 25.5;
+    char letter = 'C';
+    char text[] = "Welcome to C";
+    printf("Integer value: %d\n", number);
+    printf("Float value: %.1f\n", price);
+    printf("Character value: %c\n", letter);
+    printf("String value: %s\n", text);
 
-   printf("Integer literal: %d\n", num);
-   printf("Float literal: %f\n", decimal);
-   printf("Character literal: %c\n", ch);
-   printf("String literal: %s\n", str);
-
-  return 0;
+    return 0;
 }
-
+```
 # Output:
-Integer literal: 100
-Float literal: 10.500000
-Character literal: A
-String literal: Welcome
+<img width="501" height="417" alt="image" src="https://github.com/user-attachments/assets/8d4d33ef-6579-449d-8a47-670b69e6e281" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -78,23 +75,19 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+```
 #include <stdio.h>
-
-#define PI 3.14
-
-int main()
-{
-    const int num = 100;
-
-   printf("Macro constant: %.2f\n", PI);
-   printf("Constant variable: %d\n", num);
-
-   return 0;
+#define MAX 100
+int main() {
+    const int MIN = 10;
+    printf("Macro constant MAX = %d\n", MAX);
+    printf("Constant variable MIN = %d\n", MIN);
+    return 0;
 }
-
+```
 # Output:
-Macro constant: 3.14
-Constant variable: 100
+<img width="535" height="324" alt="image" src="https://github.com/user-attachments/assets/71a6cee1-160d-4008-9d43-e8c825a6f198" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -118,28 +111,23 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+```
 #include <stdio.h>
-
-int main()
-{
-    int a = 10;
-    float b = 20.5;
-    double c = 35.6789;
-    char d = 'A';
-
-   printf("Integer value: %d\n", a);
-   printf("Float value: %f\n", b);
-   printf("Double value: %lf\n", c);
-   printf("Character value: %c\n", d);
-
-   return 0;
+int main() {
+    int count = 10;           
+    float price = 25.75f;     
+    double distance = 123.456; 
+    char grade = 'A';         
+    printf("Integer value: %d\n", count);
+    printf("Float value: %.2f\n", price);
+    printf("Double value: %.3lf\n", distance);
+    printf("Character value: %c\n", grade);
+    return 0;
 }
-
+```
 # Output:
-Integer value: 10
-Float value: 20.500000
-Double value: 35.678900
-Character value: A
+<img width="466" height="365" alt="image" src="https://github.com/user-attachments/assets/39a70df7-3df5-4e75-bd41-7135acd4054c" />
+
 # Result:
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -180,58 +168,38 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+```
 #include <stdio.h>
 
-int main()
-{
+int main() {
     int a, b;
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+    printf("\nArithmetic Operations:\n");
+    printf("Addition (a + b): %d\n", a + b);
+    printf("Subtraction (a - b): %d\n", a - b);
+    printf("Multiplication (a * b): %d\n", a * b);
 
-   printf("Enter two integers: ");
-   scanf("%d %d", &a, &b);
-
-   printf("\nArithmetic Operations:\n");
-   printf("Addition = %d\n", a + b);
-   printf("Subtraction = %d\n", a - b);
-   printf("Multiplication = %d\n", a * b);
-
-   if (b != 0)
-    {
-        printf("Division = %d\n", a / b);
-        printf("Remainder = %d\n", a % b);
+    if (b != 0) {
+        printf("Division (a / b): %d\n", a / b);
+        printf("Remainder (a %% b): %d\n", a % b);
+    } else {
+        printf("Division and Remainder not possible (division by zero)\n");
     }
-    else
-    {
-        printf("Division and Remainder not possible\n");
-    }
+    printf("\nBitwise Operations:\n");
+    printf("AND (a & b): %d\n", a & b);
+    printf("OR (a | b): %d\n", a | b);
+    printf("XOR (a ^ b): %d\n", a ^ b);
+    printf("Left Shift (a << 1): %d\n", a << 1);
+    printf("Right Shift (a >> 1): %d\n", a >> 1);
+    printf("NOT (~a): %d\n", ~a);
 
-   printf("\nBitwise Operations:\n");
-   printf("AND = %d\n", a & b);
-   printf("OR = %d\n", a | b);
-   printf("XOR = %d\n", a ^ b);
-   printf("Left Shift = %d\n", a << 1);
-   printf("Right Shift = %d\n", a >> 1);
-   printf("NOT of first number = %d\n", ~a);
-   printf("NOT of second number = %d\n", ~b);
-
-  return 0;
+    return 0;
 }
-
+```
 # Output:
-Arithmetic Operations:
-Addition = 15
-Subtraction = 5
-Multiplication = 50
-Division = 2
-Remainder = 0
+<img width="348" height="488" alt="image" src="https://github.com/user-attachments/assets/8fb68a48-e592-4f7d-844a-78c418be812d" />
 
-Bitwise Operations:
-AND = 0
-OR = 15
-XOR = 15
-Left Shift = 20
-Right Shift = 5
-NOT of first number = -11
-NOT of second number = -6
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -276,29 +244,26 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program: 
+```
 #include <stdio.h>
-
-int main()
-{
-    int a = 10;
-    float b = 20.5;
-    double c = 35.6789;
-    char d = 'A';
-
-   printf("Integer value: %d\n", a);
-   printf("Float value: %f\n", b);
-   printf("Double value: %lf\n", c);
-   printf("Character value: %c\n", d);
-
-   return 0;
+int main() {
+    char ch;
+    printf("Enter a character: ");
+    scanf("%c", &ch);
+    (ch >= '0' && ch <= '9') ?
+        printf("The character is a Digit.\n") :
+    ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')) ?
+        ((ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U' ||
+          ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') ?
+            printf("The character is a Vowel.\n") :
+            printf("The character is a Consonant.\n")) :
+        printf("The character is a Special Symbol.\n");
+    return 0;
 }
-
-
+```
 # Output:
-Integer value: 10
-Float value: 20.500000
-Double value: 35.678900
-Character value: A
+<img width="544" height="365" alt="image" src="https://github.com/user-attachments/assets/5006858a-b534-4d0d-9ee4-fc8ed36d79d7" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
